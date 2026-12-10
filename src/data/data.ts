@@ -1,0 +1,38 @@
+import { JuliaPackage } from "@/lib/data_interface";
+import { Publication } from "@/lib/data_interface";
+
+export const juliaPackages: JuliaPackage[] = [
+    {
+        name: "PhaseGN",
+        description: "Code related to the Gross Neveu model in (2+1) dimensions.",
+        installCmd: 'using Pkg; Pkg.add(url="https://github.com/biplab37/PhaseGN")',
+        repoUrl: "https://github.com/biplab37/PhaseGN",
+        docsUrl: "https://biplab37.github.io/PhaseGN/"
+    },
+    {
+        name: "NJLModels.jl",
+        description: "Code related to the NJL models.",
+        installCmd: 'using Pkg; Pkg.add(url="https://github.com/biplab37/NJLModels.jl")',
+        repoUrl: "https://github.com/biplab37/NJLModels.jl",
+        docsUrl: "https://biplab37.github.io/NJLModels.jl/dev"
+    }
+];
+
+export const publications: Publication[] = [
+    {
+        title: "Generalized Beth–Uhlenbeck Approach to the (2+ 1)-Dimensional Gross–Neveu Model",
+        authors: "B. Mahato and D. Blaschke",
+        venue: "Journal",
+        year: "2026",
+        doiOrArxiv: "Particles(2026) 9(2)",
+        url: "https://doi.org/10.3390/particles9020056",
+    },
+    {
+        title: "Beth-Uhlenbeck equation for the thermodynamics of fluctuations in a generalized (2+1)D Gross-Neveu model",
+        authors: "B. Mahato, D. Blaschke and D. Ebert",
+        venue: "Journal",
+        year: "2025",
+        doiOrArxiv: "Phys. Rev. D 112, 036013",
+        url: "https://doi.org/10.1103/s5jq-tgz6",
+    },
+];
