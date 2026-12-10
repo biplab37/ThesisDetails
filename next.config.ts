@@ -4,8 +4,6 @@ const repoName = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
   output: "export",
   basePath: repoName,
   trailingSlash: true,

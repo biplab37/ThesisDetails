@@ -5,7 +5,7 @@ import {
 } from "lucide-react";
 import { ThemeToggle } from "@/components/themetoggle";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardContent,
@@ -134,15 +134,14 @@ export default function HomePage() {
                   <p className="text-sm text-muted-foreground">
                     Slide deck preview unavailable inline—open or download the PDF directly.
                   </p>
-                  <Button asChild variant="outline">
-                    <a
-                      href={`${basePath}/files/defense-presentation.pdf`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Open Defense Presentation PDF
-                    </a>
-                  </Button>
+                  <a
+                    href={`${basePath}/files/defense-presentation.pdf`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={buttonVariants({ variant: "outline" })}
+                  >
+                    Open Defense Presentation PDF
+                  </a>
                 </div>
               </object>
             </CardContent>
