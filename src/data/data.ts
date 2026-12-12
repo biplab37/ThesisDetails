@@ -47,4 +47,20 @@ export const publications: Publication[] = [
         doiOrArxiv: "Phys. Rev. D 112, 036013",
         url: "https://doi.org/10.1103/s5jq-tgz6",
     },
+        {
+        title: "Virial coefficients of the uniform electron gas from path-integral Monte Carlo simulations",
+        authors: " G. Röpke, T. Dornheim, J. Vorberger, D. Blaschke, and B. Mahato",
+        venue: "Journal",
+        year: "2024",
+        doiOrArxiv: "Phys. Rev. E 109 (2), 025202, 2024",
+        url: "https://doi.org/10.1103/PhysRevE.109.025202",
+    },
+        {
+        title: "Approximate Solutions of a Kinetic Theory for Graphene",
+        authors: "D. Blaschke et. al.",
+        venue: "Journal",
+        year: "2022",
+        doiOrArxiv: "Optics and Its Applications",
+        url: "https://doi.org/10.1007/978-3-031-11287-4_15",
+    },
 ];
