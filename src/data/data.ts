@@ -15,6 +15,18 @@ export const juliaPackages: JuliaPackage[] = [
         installCmd: 'using Pkg; Pkg.add(url="https://github.com/biplab37/NJLModels.jl")',
         repoUrl: "https://github.com/biplab37/NJLModels.jl",
         docsUrl: "https://biplab37.github.io/NJLModels.jl/dev"
+    },
+        {
+        name: "UsefulFunctions.jl",
+        description: "Collection of useful functions needed for the other packages",
+        installCmd: 'using Pkg; Pkg.add(url="https://github.com/biplab37/UsefulFunctions.jl")',
+        repoUrl: "https://github.com/biplab37/UsefulFunctions.jl",
+    },
+        {
+        name: "KineticEquations.jl",
+        description: "Solving Kinetic equation for electron hole plasma in Graphene",
+        installCmd: 'using Pkg; Pkg.add(url="https://github.com/biplab37/KineticEquations.jl")',
+        repoUrl: "https://github.com/biplab37/KineticEquations.jl",
     }
 ];
 
