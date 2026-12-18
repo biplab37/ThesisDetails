@@ -112,7 +112,7 @@ export default function HomePage() {
             <div className="flex items-center gap-3">
               <Button variant="secondary" className="gap-2">
                 <a
-                  href={`${basePath}/files/defense-presentation.pdf`}
+                  href={`${basePath}/files/slides.pdf`}
                   download="Defense_Presentation.pdf"
                   className="flex gap-2"
                 >
@@ -126,7 +126,7 @@ export default function HomePage() {
           <Card className="overflow-hidden border-border bg-card">
             <CardContent className="p-0">
               <object
-                data={`${basePath}/files/defense-presentation.pdf`}
+                data={`${basePath}/files/slides.pdf`}
                 type="application/pdf"
                 className="h-[480px] w-full bg-muted/40"
               >
