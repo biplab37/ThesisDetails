@@ -27,7 +27,13 @@ export const juliaPackages: JuliaPackage[] = [
         description: "Solving Kinetic equation for electron hole plasma in Graphene",
         installCmd: 'using Pkg; Pkg.add(url="https://github.com/biplab37/KineticEquations.jl")',
         repoUrl: "https://github.com/biplab37/KineticEquations.jl",
-    }
+    },
+     {
+        name: "VirialUEG.jl",
+        description: "Extracting Virial coefficient of uniform electron gas",
+        installCmd: 'using Pkg; Pkg.add(url="https://github.com/biplab37/VirialUEG.jl")',
+        repoUrl: "https://github.com/biplab37/VirialUEG.jl",
+    },
 ];
 
 export const publications: Publication[] = [
